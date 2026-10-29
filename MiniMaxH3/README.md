@@ -1,4 +1,4 @@
-# H3 —— MiniMax H3 视频提示词工程技能
+# MiniMaxH3 —— MiniMax H3 视频提示词工程技能
 
 本目录是 `Jeek_Prompt_Engineer` 仓库的一个**分类目录**，可单独复制其网址、让 Agent 只安装本模型的视频提示词技能，而不必拉取整个仓库。
 
@@ -12,8 +12,8 @@
 
 把本目录（或下方技能文件夹）的网址发给你的 Agent，**由 Agent 自动拉取并安装，无需手动下载或复制文件**：
 
-- 本分类网址：`https://github.com/Josia-doit/Jeek_Prompt_Engineer/tree/main/H3`
-- 单技能网址：`https://github.com/Josia-doit/Jeek_Prompt_Engineer/tree/main/H3/jeek-h3-prompt`
+- 本分类网址：`https://github.com/Josia-doit/Jeek_Prompt_Engineer/tree/main/MiniMaxH3`
+- 单技能网址：`https://github.com/Josia-doit/Jeek_Prompt_Engineer/tree/main/MiniMaxH3/jeek-h3-prompt`
 
 Agent 安装后，直接说「帮我把这个想法写成 H3 视频提示词」或「用 H3 做个图生视频，首帧是这张图」即可触发；技能自动判定输入模态（T2VA / I2VA / FL2VA / L2VA / Ref2VA），缺信息时主动追问。
 
